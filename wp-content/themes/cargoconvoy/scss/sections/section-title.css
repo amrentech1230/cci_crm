@@ -1,0 +1,74 @@
+/*------------------------------------------------ ## Section title ------------------------------------------------*/
+.section-title {
+  margin-bottom: 40px;
+  position: relative;
+}
+.section-title .subtitle {
+  font-weight: 600;
+  font-size: 16px;
+  color: #658b00;
+  background: linear-gradient(180deg, rgba(250, 67, 24, 0) 15.22%, rgba(250, 67, 24, 0.0833333) 33.76%, rgba(250, 67, 24, 0.23) 58.49%, rgba(250, 67, 24, 0.39383) 79.25%, #a6ce3a 100%);
+  height: 46px;
+  line-height: 46px;
+  border-radius: 20px;
+  display: inline-block;
+  position: relative;
+  z-index: 0;
+  padding: 0 30px;
+  margin-bottom: 19px;
+}
+.section-title .subtitle:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: -webkit-fill-available;
+  width: -webkit-fill-available;
+  background: #fff;
+  border-radius: 50px;
+  z-index: -1;
+  margin: 0 2px 2px;
+}
+.section-title .subtitle.style-2 {
+  background-size: 100% 100%;
+  background-position: bottom;
+  background-repeat: no-repeat;
+}
+.section-title .subtitle.style-2:after {
+  display: none;
+}
+.section-title .title {
+  margin-bottom: 0;
+  margin-top: 0;
+  font-size: 36px;
+  font-weight: 900;
+  position: relative;
+  z-index: 0; 
+}
+.section-title .content {
+  margin-top: 17px;
+  margin-bottom: 0;
+  padding: 10px;
+}
+.section-title .content.left-line {
+  border-left: 5px solid var(--main-color);
+}
+.section-title .small-title {
+  margin-top: 18px;
+  line-height: 36px;
+}
+.section-title .btn {
+  margin-top: 30px;
+}
+.section-title.style-white .subtitle {
+  color: #fff;
+}
+.section-title.style-white .title {
+  color: #fff;
+}
+.section-title.style-white .content {
+  color: #d6d6d6;
+}
+.section-title.style-white .small-title {
+  color: #fff;
+}

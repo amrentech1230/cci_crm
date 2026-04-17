@@ -1,0 +1,38 @@
+.credit-check .information .form-control {
+    height: unset !important;
+    padding: 2px 12px;
+    font-size: 14px;
+}
+.credit-check .information label {
+    font-weight: 700;
+    font-size: 14px;
+    color: #636363;
+}
+.credit-check .information{
+	       box-shadow: 0 4px 8px 0 rgb(0 0 0 / 12%), 0 6px 20px 0 rgb(0 0 0 / 9%);
+    padding: 20px 30px;
+        margin-bottom: 16px;
+    border-radius: 13px;
+}
+.credit-check h4 {
+    text-align: center;
+    font-weight: 700;
+}
+.credit-check .information .form-group {
+    margin-bottom: 0;
+}
+.credit-check form {
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+.credit-check form .btn.btn-primary {
+    padding: 3px 21px;
+    font-size: 14px;
+}
+.credit-check .form-check p {
+    font-size: 14px;
+    font-weight: 400;
+}

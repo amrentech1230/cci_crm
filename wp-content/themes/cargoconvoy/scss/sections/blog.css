@@ -1,0 +1,382 @@
+/*------------------------------------------------ blog style ------------------------------------------------*/
+a{
+  text-decoration: none !important;
+}
+.single-blog-inner {
+  margin-bottom: 30px;
+}
+.single-blog-inner.style-2 {
+  margin-bottom: 40px;
+}
+.single-blog-inner.style-2 .details {
+  padding: 37px 40px 40px;
+}
+.single-blog-inner.style-2 .details h2 {
+  line-height: 38px;
+  margin-bottom: 15px;
+  font-weight: 700;
+
+}
+.single-blog-inner.style-2 .details h2 a{
+  color: #03000c;
+    font-size: 21px;
+}
+.single-blog-inner.style-2 .details p {
+  margin-bottom: 25px;
+}
+.single-blog-inner.style-2 .blog-meta {
+  border-bottom: 0;
+  padding-bottom: 0;
+  margin: 0 0 1px 0;
+}
+.single-blog-inner .thumb {
+  position: relative;
+  overflow: hidden;
+}
+.single-blog-inner .thumb img {
+  /*transform: scale(1.05);*/
+  transition: 0.9s;
+  width: 100%;
+}
+.single-blog-inner .thumb .video-play-btn {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+.single-blog-inner .blog-meta {
+  margin: 0;
+  padding: 0;
+  margin-bottom: 21px;
+  border-bottom: 1px solid #d6d6d6;
+  margin-top: 16px;
+  padding-bottom: 22px;
+}
+.single-blog-inner .blog-meta li {
+  display: inline-flex;
+      align-items: center;
+      margin-right: 15px;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 0;
+      color: #565969;
+}
+.single-blog-inner .blog-meta li i, .single-blog-inner .blog-meta li svg {
+  margin-right: 10px;
+  color: var(--main-color);
+}
+.single-blog-inner .blog-meta li:last-child {
+  margin-right: 0;
+}
+.single-blog-inner .details {
+  padding: 24px;
+  position: relative;
+  background: #fff;
+  box-shadow: 0px 6px 30px rgba(7, 36, 95, 0.08);
+}
+.single-blog-inner .details h4 {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 20px;
+  margin-bottom: 0;
+  color: #080c24;
+}
+.single-blog-inner .details h4 a{
+  color: #080c24;
+}
+.single-blog-inner .details h4 a:hover {
+  color: #a6ce3a;
+}
+.single-blog-inner .details .read-more-text {
+  font-weight: 600;
+  font-size: 14px;
+}
+.single-blog-inner .details p {
+      color: #565969;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 20px;
+}
+/*.single-blog-inner:hover .thumb img {
+  transform: scale(1.1);
+}*/
+.blog-thumb-slider {
+  position: relative;
+}
+.blog-thumb-slider .owl-nav button {
+  height: 60px;
+  width: 60px;
+  position: absolute;
+  top: 50%;
+  border: 0;
+  border-radius: 50%;
+  background: var(--main-color);
+  color: #fff;
+  font-size: 30px;
+  cursor: pointer;
+  margin-top: -30px;
+}
+.blog-thumb-slider .owl-nav button.owl-prev {
+  left: 0;
+}
+.blog-thumb-slider .owl-nav button.owl-next {
+  right: 0;
+}
+/************ page navigation ************/
+.pagination {
+  display: inline-flex;
+  margin: 20px 0 0 0;
+}
+.pagination .pagination-arrow a {
+  border: 0;
+}
+.pagination .pagination-arrow a:hover {
+  border: 0;
+}
+.pagination li a {
+  height: 40px;
+  width: 40px;
+  margin-right: 0px;
+  border: 0;
+  border-radius: 5px !important;
+  background-color: rgba(0, 15, 87, 0.1);
+  line-height: 42px;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+  font-weight: 500;
+  font-size: 16px;
+  font-family: var(--heading-font);
+}
+.pagination li a:active, .pagination li a:focus, .pagination li a:hover {
+  background: var(--main-color);
+  color: #fff;
+  box-shadow: 0px 8px 19px rgba(255, 76, 19, 0.3);
+}
+.pagination li a.active {
+  background: var(--main-color);
+  color: #fff;
+  box-shadow: 0px 8px 19px rgba(255, 76, 19, 0.3);
+}
+.pagination li a.page-next {
+  width: auto;
+  background: transparent;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--main-color);
+  margin-left: 10px;
+}
+.pagination li a.page-next:hover {
+  box-shadow: none;
+  color: var(--heading-color);
+}
+.pagination li + li {
+  margin-left: 10px;
+}
+.pagination li:first-child a {
+  border-radius: 2px 0 0 2px;
+}
+.pagination li:last-child a {
+  border-radius: 0 2px 2px 0;
+}
+/******** blog-details-page-content ***********/
+blockquote {
+  background: rgba(8, 12, 36, 0.06);
+  margin: 30px 0px;
+  padding: 31px 50px 38px;
+  position: relative;
+  border-left: 5px solid var(--main-color);
+}
+blockquote span {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 26px;
+  font-family: var(--heading-font);
+  color: var(--heading-color);
+  position: relative;
+  padding-left: 69px;
+}
+blockquote span:after {
+  position: absolute;
+  content: "";
+  left: 0;
+  top: 50%;
+  background: var(--main-color);
+  height: 4px;
+  width: 59px;
+}
+blockquote p {
+  font-weight: 600;
+  font-size: 18px;
+  font-style: italic;
+  line-height: 30px;
+  color: var(--heading-color);
+  margin-bottom: 3px !important;
+}
+blockquote .d-flex {
+  align-items: flex-end;
+}
+blockquote .icon {
+  margin-left: auto;
+  flex: none;
+}
+.blog-details-area .video-thumb-wrap .video-play-btn {
+  animation: none;
+}
+.blog-details-area .video-thumb-wrap .video-play-btn:after {
+  height: 100px;
+  width: 100px;
+  background: var(--main-color);
+  opacity: 0.3;
+  border: 0;
+  left: -20px;
+  top: -20px;
+}
+/*********** tag-and-share ************/
+.tag-and-share {
+  padding-top: 30px;
+  margin-top: 25px;
+  border-top: 1px solid #d6d6d6;
+}
+.tag-and-share strong {
+  margin-bottom: 0px;
+  color: var(--heading-color);
+  font-family: var(--heading-font);
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 26px;
+}
+.tag-and-share .tags a {
+  display: inline-block;
+  background: rgba(8, 12, 36, 0.06);
+  height: 40px;
+  line-height: 40px;
+  padding: 0 20px;
+  margin: 0 0 0 10px;
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--heading-color);
+  margin-bottom: 10px;
+}
+.tag-and-share .tags a:hover {
+  background: var(--main-color);
+  color: #fff;
+}
+.tag-and-share .social-media {
+  display: inline-block;
+  margin-left: 14px;
+}
+.tag-and-share .social-media li {
+  margin: 0 0px;
+}
+.tag-and-share .social-media li a {
+  background: rgba(8, 12, 36, 0.08);
+  font-size: 14px;
+  color: var(--paragraph-color);
+}
+.tag-and-share .social-media li a:hover {
+  background: var(--main-color);
+  color: #fff;
+}
+.singla-blog-share-wrap {
+  text-align: center;
+  display: block;
+  height: 60px;
+  line-height: 60px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #fff;
+}
+.singla-blog-share-wrap.style-facebook {
+  background: #3b5998;
+}
+.singla-blog-share-wrap.style-twitter {
+  background: #1aa9f3;
+}
+.singla-blog-share-wrap.style-pinterest {
+  background: #ac1e30;
+}
+.singla-blog-share-wrap:hover {
+  background: #fff !important;
+  color: #03000c;
+}
+/******* blog-comment *******/
+.blog-comment {
+  margin-top: 40px;
+  padding: 33px 40px 31px;
+  background: #fff;
+  box-shadow: 0px 6px 50px rgba(8, 12, 36, 0.08);
+  margin-bottom: 40px;
+}
+.blog-comment h4 {
+  margin-bottom: 23px;
+  line-height: 39px;
+}
+.blog-comment .media {
+  margin-bottom: 30px;
+  padding: 0;
+  display: flex;
+  background: transparent;
+  border-bottom: 1px solid #d6d6d6;
+}
+.blog-comment .media.media-nesting {
+  padding-left: 120px;
+}
+.blog-comment .media a {
+  flex: none;
+}
+.blog-comment .media a img {
+  border-radius: 50%;
+}
+.blog-comment .media .media-body {
+  margin-left: 20px;
+  position: relative;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 21px;
+}
+.blog-comment .media .media-body h6 {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 30px;
+  margin-bottom: 0;
+}
+.blog-comment .media .media-body .date {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 26px;
+  font-style: italic;
+  color: var(--paragraph-color);
+  display: block;
+}
+.blog-comment .media .media-body p {
+  margin-top: 13px;
+  line-height: 26px;
+  margin-bottom: 11px;
+}
+.blog-comment .media .media-body a {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 26px;
+  color: var(--main-color);
+}
+.blog-comment .media .media-body a i, .blog-comment .media .media-body a svg {
+  margin-right: 6px;
+}
+.blog-comment-form {
+  margin-top: 40px;
+  padding: 33px 40px 40px;
+  background: #fff;
+  box-shadow: 0px 6px 50px rgba(8, 12, 36, 0.08);
+}
+.blog-comment-form h4 {
+  margin-bottom: 12px;
+  line-height: 39px;
+}
+.blog-comment-form p {
+  margin-bottom: 26px;
+  line-height: 26px;
+}
+.blog-comment-form .btn {
+  height: 55px;
+  line-height: 55px;
+}

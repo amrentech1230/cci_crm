@@ -1,0 +1,187 @@
+/*-------------------------------------------------- ##Footer ---------------------------------------------------*/
+.footer-area {
+  position: relative;
+  background-color: #080c24;
+  padding-top: 40px;
+}
+.footer-area.style-2 .footer-top {
+  padding: 0;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+.footer-area .widget {
+  position: relative;
+  z-index: 2;
+}
+.footer-area .widget-title {
+  padding-bottom: 13px;
+  margin-bottom: 26px;
+  position: relative;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 31px;
+  color: #f8f8f8;
+}
+.footer-area .widget-title:after {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 3px;
+  bottom: 0px;
+  left: 0;
+  background: linear-gradient(90.09deg, #a6ce3a -7.63%, rgba(250, 67, 24, 0) 99.84%);
+  transform: translate(0, 50%);
+  z-index: -1;
+}
+.footer-area .widget_about .thumb {
+  margin-bottom: 13px;
+}
+.footer-area .widget_about .details p {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 26px;
+  color: #fff;
+  margin-bottom: 30px;
+}
+.footer-area .widget_nav_menu ul {
+  margin: 0;
+  padding: 0;
+}
+.footer-area .widget_nav_menu ul li {
+  list-style: none;
+  position: relative;
+  color: #d6d6d6;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 26px;
+}
+.footer-area .widget_nav_menu ul li i, .footer-area .widget_nav_menu ul li svg {
+  margin-right: 3px;
+}
+.footer-area .widget_nav_menu ul li + li {
+  margin-top: 6px;
+}
+.footer-area .widget_nav_menu ul li a{
+  color: #fff;
+}
+.footer-area .widget_nav_menu ul li a:hover {
+  color: var(--main-color);
+}
+.footer-bottom-area {
+  background: #161922;
+  padding: 21.5px 0;
+}
+.footer-bottom-area p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: #fff;
+  margin-bottom: 0;
+}
+.footer-bottom-area p a {
+  color: var(--main-color);
+}
+.footer-bottom-area ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.footer-bottom-area ul li {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  color: #fff;
+  display: inline-block;
+}
+.footer-bottom-area ul li + li {
+  border-left: 1px solid #fff;
+  padding-left: 9px;
+  margin-left: 6px;
+}
+.footer-top-subscribe {
+  display: flex;
+  align-items: center;
+}
+.footer-top-subscribe h3 {
+  color: #fff;
+  margin-bottom: 0;
+  padding: 50px 0 47px;
+}
+.footer-top-subscribe .media-left {
+  margin-left: 78px;
+  padding-left: 80px;
+  padding-right: 58px;
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+}
+.footer-top-subscribe .thumb {
+  flex: none;
+}
+.footer-top-subscribe .single-subscribe-inner {
+  min-width: 360px;
+  flex: none;
+}
+.footer-area-3 {
+  background: #201d2e;
+}
+.footer-area-3 .footer-widget-area {
+  padding: 130px 0 100px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+.footer-area-3 ul {
+  list-style: none;
+  padding: 0 !important;
+}
+.footer-area-3 ul li a {
+  color: #fff;
+  padding: 3px 0;
+  display: block;
+  transition: all 0.2s linear;
+}
+.footer-area-3 ul li a:hover {
+  color: var(--main-color);
+}
+.footer-area-3 .footer-copyright-area {
+  padding: 20px 0;
+  color: #fff;
+}
+.footer-area-3 .footer-copyright-area a {
+  color: #fff;
+}
+.footer-area-3 .footer-copyright-area .footer-social {
+  float: right;
+  text-align: right;
+}
+.footer-area-3 .footer-copyright-area .footer-social .social-link {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.footer-area-3 .footer-copyright-area .footer-social .social-link li {
+  display: inline-flex;
+  margin: 5px;
+}
+.footer-area-3 .footer-copyright-area .footer-social .social-link li:first-child {
+  margin-left: 5px;
+}
+.footer-area-3 .footer-copyright-area .footer-social .social-link li a {
+  display: block;
+  text-align: center;
+  font-size: 16px;
+  color: #fff;
+}
+.footer-area-3 .footer-copyright-area .footer-social .social-link li:hover .facebook i {
+  color: #3b5999;
+}
+.footer-area-3 .footer-copyright-area .footer-social .social-link li:hover .twitter i {
+  color: #55acee;
+}
+.footer-area-3 .footer-copyright-area .footer-social .social-link li:hover .youtube i {
+  color: #cd201f;
+}
+.footer-area-3 .footer-copyright-area .footer-social .social-link li:hover .instagram i {
+  color: #e4405f;
+}
+.footer-area-3 .footer-widget p {
+  color: #fff;
+}
